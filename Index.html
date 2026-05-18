@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="utf-8">
-  <title></title>
+  <title>Korn</title>
   <meta name="author" content="">
   <meta name="description" content="">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,7 +16,7 @@
 
 <style>
     body {
-        background-color: #272525;
+        background-color: #000000;
     }
     h1 {
         color: #fff;
@@ -26,9 +26,14 @@
     img {
         display: block;
         margin: 20px auto;
-        max-width: 80%;
+        max-width: 100%;
         height: auto;
         position: relative;
+    }
+  
+    .carousel-item img {
+        max-height: 250px;
+        object-fit: cover;
     }
     p {
         color: #fff;
@@ -43,50 +48,68 @@
 
 <body>
 
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Korn</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarScroll">
-      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Biografia</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Albumit</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Uutiset
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Ajankohtaiset</a></li>
-            <li><a class="dropdown-item" href="#">Keikat</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Sosiaalinen media</a></li>
-          </ul>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Link</a>
-        </li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Hae</button>
-      </form>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="Index.html">Korn</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarScroll">
+        <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="biografia.html">Biografia</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="albumit.html">Albumit</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Uutiset
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="ajankohtaiset.html">Ajankohtaiset</a></li>
+              <li><a class="dropdown-item" href="keikat.html">Keikat</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="sosiaalinen_media.html">Sosiaalinen media</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Link</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Hae</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div style="max-width: 400px; margin: 0 auto;">
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="korn_21.jpg" class="d-block w-100" alt="Korn">
+        </div>
+        <div class="carousel-item">
+          <img src="korn_49.jpg" class="d-block w-100" alt="Korn">
+        </div>
+        <div class="carousel-item">
+          <img src="korn_50.jpg" class="d-block w-100" alt="Korn">
+        </div>
+      </div>
     </div>
   </div>
-</nav>
 
-<h1>Korn - Nu metallin ikoni</h1>
+  <br>
 
-  <p>Korn ei ole vain bändi – se on ilmiö. Jo 1990-luvulta lähtien Korn on yhdistänyt raskaat riffit, synkän tunnelman ja aidot tunteet tavalla, joka muutti koko nu metal -genren pysyvästi. Jonathan Davisin tunnistettava ääni ja bändin omaperäinen soundi tekevät Kornista yhden kaikkien aikojen vaikuttavimmista metallibändeistä.</p>
+  <h1>Korn - Nu metallin ikoni</h1>
 
-<img src="korn_1.jpg" alt="korn" />
+    <p>Korn ei ole vain bändi – se on ilmiö. Jo 1990-luvulta lähtien Korn on yhdistänyt raskaat riffit, synkän tunnelman ja aidot tunteet tavalla, joka muutti koko nu metal -genren pysyvästi. Jonathan Davisin tunnistettava ääni ja bändin omaperäinen soundi tekevät Kornista yhden kaikkien aikojen vaikuttavimmista metallibändeistä.</p>
 
-  <script src="js/script.js"></script>
+  <img src="korn_1.jpg" alt="korn" />
+
+    <script src="js/script.js"></script>
 </body>
 
 </html>
